@@ -1,0 +1,82 @@
+[
+    {
+        "resume": "resume1.pdf",
+        "score": 35.970001220703125,
+        "skills": [
+            "python",
+            "java",
+            "sql",
+            "django",
+            "fastapi",
+            "machine learning",
+            "deep learning",
+            "tensorflow",
+            "pytorch",
+            "docker",
+            "git"
+        ],
+        "evaluation": "**Strengths:**\n\n- Strong background in computer science with a focus on AI and machine learning.\n- Possesses a comprehensive set of skills in Python, SQL, Git, Docker, and FastAPI.\n- Demonstrated experience in building and managing databases, including relational and object-oriented databases.\n- Strong understanding of computer vision and image processing techniques.\n- Experience in project management and collaboration.\n\n**Weaknesses:**\n\n- Limited experience in Django REST Framework, which is a popular choice for building REST APIs.\n- No mention of specific machine learning libraries or frameworks beyond TensorFlow and PyTorch.\n- No information about the candidate's experience with data preprocessing and data pipeline development.\n\n**Hiring Recommendation:**\n\nHire the candidate for the position of Backend Developer. Given their strong foundation in computer science and relevant skills, they would be well-suited for the role. However, if the candidate is seeking a position in a Django REST Framework-based environment, they may need to consider additional training or mentorship."
+    },
+    {
+        "resume": "82246962.pdf",
+        "score": 33.40999984741211,
+        "skills": [
+            "python",
+            "sql",
+            "git"
+        ],
+        "evaluation": "**Strengths:**\n\n- 10+ years of experience in the electronics manufacturing and test engineering environment.\n- Strong background in Python, FastAPI, SQL, Git, and Docker.\n- Experience with various test equipment tools and software.\n- Ability to work independently and as part of a team.\n- Excellent communication and interpersonal skills.\n\n**Weaknesses:**\n\n- No information about specific skills or experience in the job description.\n- No information about the company or its culture.\n\n**Hiring Recommendation:**\n\nHire the candidate for the position based on their experience and skills, but also consider the following:\n\n- Emphasize the candidate's experience in electronics manufacturing and test engineering.\n- Provide the candidate with more information about the company and its culture.\n- Offer the candidate the opportunity to participate in training and development programs to enhance their skills."
+    },
+    {
+        "resume": "90280583.pdf",
+        "score": 30.959999084472656,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong track record of success in a leadership role in a manufacturing company.\n- Proven ability to build and maintain high-performing teams.\n- Deep understanding of ERP systems and configuration management.\n- Strong analytical and problem-solving skills.\n- Excellent communication and interpersonal skills.\n\n**Weaknesses:**\n\n- Limited experience in Agile development methodologies.\n- May be less familiar with the latest technologies and trends in the software development industry.\n- May be a bit of a control freak.\n\n**Hiring Recommendation:**\n\nHire the candidate for the position of Backend Developer. Given his strong leadership skills, experience in ERP systems, and deep understanding of configuration management, he would be a valuable asset to the team. His experience in lean manufacturing and project management would also be beneficial.\n\n**Additional Notes:**\n\n- The candidate should be encouraged to learn Agile development methodologies and stay updated on the latest technologies in the software development industry.\n- The company should provide the candidate with opportunities for growth and development."
+    },
+    {
+        "resume": "74236636.pdf",
+        "score": 28.25,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong foundation in computer science, with a focus on Python, SQL, and Git.\n- Experience in database design and backend development.\n- Ability to work independently and as part of a team.\n- Excellent communication and interpersonal skills.\n- Strong problem-solving abilities.\n\n**Weaknesses:**\n\n- Limited experience in cloud computing platforms such as Docker.\n- No mention of specific projects or accomplishments in the resume.\n- The similarity score is relatively low, indicating that the candidate may have limited experience in the industry.\n\n**Hiring Recommendation:**\n\nDespite the candidate's weaknesses, they could be a valuable asset to a company that values backend development skills. Their strong foundation in computer science and ability to work independently would make them a quick learner and adapter. Their experience in database design and backend development would be a valuable asset to any team working on complex engineering projects.\n\n**Additional Tips for Improvement:**\n\n- Highlight any relevant skills or experiences in the resume, such as cloud computing experience or specific engineering projects.\n- Seek out volunteer or internship opportunities in the tech industry to gain more experience.\n- Network with professionals in the field and attend industry events to expand their knowledge and build connections."
+    },
+    {
+        "resume": "86828820.pdf",
+        "score": 27.190000534057617,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong background in backend development with experience in building APIs and database design.\n- Possesses a comprehensive set of skills in Python, FastAPI, SQL, Git, and Docker.\n- Demonstrated ability to design and implement efficient and scalable backend solutions.\n- Strong understanding of product development and manufacturing processes.\n- Excellent communication and interpersonal skills, with a proven track record of collaborating effectively with cross-functional teams.\n\n**Weaknesses:**\n\n- Limited experience in Agile development methodologies and project management tools.\n- May need additional training in data modeling and SQL optimization.\n- Has a relatively smaller codebase compared to other candidates.\n\n**Hiring Recommendation:**\n\nHire the candidate for the Backend Developer position based on their strong technical skills and relevant experience. Given their experience in Agile development and project management, they may be well-suited for a role that involves working in a fast-paced and iterative environment.\n\n**Additional Notes:**\n\n- The candidate may benefit from additional training in data modeling and SQL optimization to enhance their data handling capabilities.\n- Their ability to work independently and as part of a team should be carefully evaluated during the hiring process.\n- The candidate should be encouraged to showcase their problem-solving skills and ability to think creatively to demonstrate their potential for success in the role."
+    },
+    {
+        "resume": "82125182.pdf",
+        "score": 26.610000610351562,
+        "skills": [
+            "java"
+        ],
+        "evaluation": "**Strengths:**\n\n- Strong academic background with a Bachelor of Science degree in Chemical Engineering from the University of Alabama.\n- Relevant work experience as a Chemical Engineering Intern at AkzoNobel, where he gained hands-on experience in various chemical processes and project management skills.\n- Excellent communication and interpersonal skills, as evidenced by his ability to interact with team members and stakeholders effectively.\n- Strong problem-solving abilities and a willingness to learn new things.\n\n**Weaknesses:**\n\n- Limited experience in software development and backend development.\n- The job description does not specify any experience with Git or Docker, which are essential tools for modern software development.\n- The candidate may have difficulty with technical writing and documentation skills, which may be required for backend development roles.\n\n**Hiring Recommendation:**\n\nHire the candidate for a Backend Developer role with the understanding that he will need to acquire additional skills and experience in software development and backend development. Provide mentorship and training opportunities to help him bridge the skills gap."
+    },
+    {
+        "resume": "81125166.pdf",
+        "score": 24.15999984741211,
+        "skills": [
+            "git"
+        ],
+        "evaluation": "**Strengths:**\n\n- Strong background in manufacturing engineering with a proven track record of success in various roles.\n- Deep expertise in CNC programming, including Amada, Trumpf, and Motoman equipment.\n- Strong understanding of design, engineering, and problem-solving skills.\n- Excellent communication and interpersonal skills, with a proven ability to interact with customers and colleagues.\n- Strong analytical and problem-solving abilities, with a focus on customer satisfaction.\n\n**Weaknesses:**\n\n- Limited experience in database design and SQL.\n- No mention of specific software development tools or frameworks, such as FastAPI or Docker.\n- No information about the candidate's experience with research and development projects.\n\n**Hiring Recommendation:**\n\nHire the candidate for the Backend Developer position based on their strong background and skills. Given their experience and expertise, they would be well-suited for the role.\n\n**Additional Considerations:**\n\n- The candidate should be encouraged to focus on developing their skills in SQL and database design.\n- The company may want to consider providing training opportunities to help the candidate gain experience in these areas.\n- The candidate should be given the opportunity to demonstrate their problem-solving skills and ability to work independently."
+    },
+    {
+        "resume": "86209934.pdf",
+        "score": 21.56999969482422,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong background in backend development with experience in the manufacturing industry.\n- Possesses a deep understanding of SQL, Python, and FastAPI, which are essential skills for a backend developer.\n- Has experience with database design and implementation, which is crucial for any backend developer.\n- Has experience with Git and Docker, which are widely used tools in the software development lifecycle.\n\n**Weaknesses:**\n\n- Limited experience in machine learning and data analytics.\n- May need additional training in SQL database optimization and performance tuning.\n- Has a relatively small sample size of relevant experience.\n\n**Hiring Recommendation:**\n\nHire the candidate for the position of Backend Developer based on their strong skills and experience. Given their background, they would be well-suited for roles that involve backend development, database design, and machine learning. However, they would benefit from additional training in SQL database optimization and performance tuning to enhance their technical skills."
+    },
+    {
+        "resume": "96029688.pdf",
+        "score": 20.989999771118164,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong track record in a relevant field (Maintenance Engineering)\n- Experience in building APIs, database design, and backend development\n- Expertise in Maximo workflow management and troubleshooting\n- Ability to implement Lean Manufacturing principles and reduce waste\n- Strong analytical and problem-solving skills\n- Excellent communication and interpersonal skills\n\n**Weaknesses:**\n\n- Limited experience in SQL and Git\n- No information about previous work experience or accomplishments\n\n**Hiring Recommendation:**\n\nHire the candidate for the Backend Developer position based on their strong skills and experience. Given their experience in Maximo and API development, they would be well-suited for this role. Their ability to implement Lean Manufacturing principles and reduce waste would also be valuable assets to the team.\n\n**Additional Notes:**\n\n- The candidate may benefit from additional training in SQL and Git.\n- They should be able to demonstrate their problem-solving skills through specific examples from their previous experience.\n- The candidate should be a self-starter and able to work independently."
+    },
+    {
+        "resume": "77828437.pdf",
+        "score": 18.25,
+        "skills": [],
+        "evaluation": "**Strengths:**\n\n- Strong academic background in Mechanical Engineering with a focus on combustion and fluid dynamics.\n- Relevant work experience in mechanical design engineering, manufacturing engineering, and research.\n- Proven skills in Python, FastAPI, SQL, Git, and Docker.\n- Excellent communication and problem-solving abilities.\n- Strong analytical and critical thinking skills.\n\n**Weaknesses:**\n\n- Limited experience in software development and backend development.\n- No mention of specific projects or accomplishments in a resume.\n- The Resume does not provide any insights into the candidate's motivation or career goals.\n\n**Hiring Recommendation:**\n\nDespite the candidate's weaknesses, they possess the necessary skills and experience for a Backend Developer role in the recruitment industry. With further development in software development and backend technologies, they could potentially transition into a more specialized role in the field.\n\n**Additional Tips for Improvement:**\n\n- Highlight any relevant coursework, projects, or research activities in the candidate's resume.\n- Include specific examples of their technical skills and accomplishments in the job description.\n- Seek feedback from career counselors or mentors to identify areas for improvement."
+    }
+]

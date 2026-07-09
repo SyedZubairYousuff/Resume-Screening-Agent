@@ -1,0 +1,13 @@
+Backend Developer
+
+Required Skills:
+Python
+FastAPI
+SQL
+Git
+Docker
+
+Responsibilities:
+Build APIs
+Database Design
+Backend Development
