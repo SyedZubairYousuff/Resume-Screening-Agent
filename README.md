@@ -1,56 +1,60 @@
-# Resume Screening Agent
+Resume Screening Agent
 
-## Overview
+Overview
 
 This project is an AI-powered Resume Screening Agent developed as part of the Rooman Technologies 24-Hour AI Agent Challenge.
 
-The agent analyzes resumes against a given Job Description (JD), calculates semantic similarity using embeddings, extracts relevant technical skills, and generates an AI-based evaluation with hiring recommendations.
+The agent analyzes resumes against a given Job Description (JD), calculates semantic similarity using embeddings, extracts relevant technical skills, and generates AI-powered candidate evaluations with hiring recommendations.
 
-The system is built using LangGraph for workflow orchestration, Ollama (Gemma 2B) for candidate evaluation, and SentenceTransformers for semantic matching.
-
----
-
-## Features
-
-* Parse resumes in PDF, DOCX, and TXT formats
-* Extract technical skills from resumes
-* Compare resumes against a Job Description using semantic similarity
-* Generate AI-powered candidate evaluations
-* Rank candidates based on relevance
-* Process multiple resumes in a single run
-* Export ranked results to CSV and JSON
-* LangGraph-based agent workflow
+The system is built using LangGraph for workflow orchestration, Ollama (Gemma 2B running locally) for candidate evaluation, and SentenceTransformers for semantic matching.
 
 ---
 
-## Tech Stack
+Features
 
-* Python
-* LangGraph
-* Ollama
-* Gemma 2B
-* SentenceTransformers
-* FastAPI
-* Pandas
-* pdfplumber
-* python-docx
-* scikit-learn
+- Parse resumes in PDF, DOCX, and TXT formats
+- Extract technical skills from resumes
+- Compare resumes against a Job Description using semantic similarity
+- Generate AI-powered candidate evaluations
+- Rank candidates based on relevance
+- Process multiple resumes in a single run
+- Export ranked results to CSV and JSON
+- LangGraph-based agent workflow
 
 ---
 
-## Project Structure
+Tech Stack
 
-```text
+- Python
+- LangGraph
+- Ollama
+- Gemma 2B
+- SentenceTransformers
+- FastAPI
+- Pandas
+- pdfplumber
+- python-docx
+- scikit-learn
+
+---
+
+Project Structure
+
 Resume-Agent/
 │
-├── api.py
-├── batch_screen.py
-├── graph.py
-├── nodes.py
-├── parser.py
-├── scorer.py
-├── state.py
+├── app/
+│   ├── graph.py
+│   ├── nodes.py
+│   ├── parser.py
+│   ├── scorer.py
+│   ├── state.py
+│   ├── api.py
+│   └── test_parser.py
+│
 ├── main.py
+├── batch_screen.py
+├── requirements.txt
+├── README.md
 │
 ├── jd/
 │   └── backend_jd.txt
@@ -58,18 +62,14 @@ Resume-Agent/
 ├── resumes/
 │   └── sample resumes
 │
-├── outputs/
-│   ├── ranked_candidates.csv
-│   └── ranked_candidates.json
-│
-└── requirements.txt
-```
+└── outputs/
+    ├── ranked_candidates.csv
+    └── ranked_candidates.json
 
 ---
 
-## Agent Workflow
+Agent Workflow
 
-```text
 Job Description + Resume
             │
             ▼
@@ -89,35 +89,36 @@ Job Description + Resume
             │
             ▼
       CSV / JSON Output
-```
+
+LangGraph Workflow
+
+The agent is implemented using LangGraph with the following nodes:
+
+1. extract_skills_node – extracts predefined technical skills from the resume.
+2. llm_evaluation_node – uses Gemma 2B to generate strengths, weaknesses, and hiring recommendations.
+3. finalize_node – compiles the final candidate evaluation and ranking output.
 
 ---
 
-## Installation
+Installation
 
-### Create Virtual Environment
+Create Virtual Environment
 
-```bash
 python -m venv myenv
-```
 
-### Activate Environment
+Activate Environment
 
 Windows:
 
-```bash
 myenv\Scripts\activate
-```
 
-### Install Dependencies
+Install Dependencies
 
-```bash
 pip install -r requirements.txt
-```
 
 ---
 
-## Setup Ollama
+Setup Ollama
 
 Install Ollama from:
 
@@ -125,74 +126,59 @@ https://ollama.com
 
 Pull the Gemma model:
 
-```bash
 ollama pull gemma:2b
-```
 
 Start Ollama:
 
-```bash
 ollama serve
-```
 
 ---
 
-## Running the Agent
+Running the Agent
 
-### Single Resume Evaluation
+Single Resume Evaluation
 
-```bash
 python main.py
-```
 
-### Batch Resume Screening
+Batch Resume Screening
 
-```bash
 python batch_screen.py
-```
 
 This generates:
 
-```text
 outputs/
 ├── ranked_candidates.csv
 └── ranked_candidates.json
-```
 
-### Run FastAPI Server
+Run FastAPI Server
 
-```bash
-uvicorn api:app --reload
-```
+uvicorn app.api:app --reload
 
 API documentation:
 
-```text
 http://127.0.0.1:8000/docs
-```
 
 ---
 
-## Scoring Method
+Scoring Method
 
-The agent uses semantic similarity between the Job Description and resume content.
+The agent ranks resumes using semantic similarity between the Job Description and resume content.
 
 Steps:
 
-1. Extract resume text
-2. Generate embeddings using SentenceTransformers (`all-MiniLM-L6-v2`)
-3. Calculate cosine similarity between JD and resume
-4. Extract matching skills
-5. Generate evaluation using Gemma 2B
-6. Rank candidates by similarity score
+1. Extract text from resumes.
+2. Generate embeddings using SentenceTransformers ("all-MiniLM-L6-v2").
+3. Compute cosine similarity between the JD and resume.
+4. Extract matching technical skills.
+5. Generate strengths, weaknesses, and hiring recommendations using Gemma 2B.
+6. Rank candidates based on similarity score.
 
 ---
 
-## Sample Output
+Sample Output
 
-```json
 {
-    "resume": "resume1.pdf",
+    "resume": "1919354.pdf",
     "score": 72.56,
     "skills": [
         "python",
@@ -203,32 +189,32 @@ Steps:
     ],
     "evaluation": "Strengths, Weaknesses and Hiring Recommendation generated by the LLM"
 }
-```
 
 ---
 
-## Tradeoffs
+Tradeoffs
 
-* Uses a lightweight local model (Gemma 2B) for faster local inference.
-* Skill extraction is keyword-based.
-* PDF extraction currently supports text-based PDFs.
-* Scanned PDFs requiring OCR are not supported in the current version.
-
----
-
-## Future Improvements
-
-* OCR support for scanned resumes
-* Advanced skill extraction using NLP and NER
-* Experience-based scoring
-* Multi-JD comparison
-* Interactive web dashboard
-* Resume summarization and interview question generation
+- Uses a lightweight local LLM (Gemma 2B via Ollama) for faster local inference.
+- Skill extraction is keyword-based.
+- PDF extraction currently supports text-based PDFs.
+- Scanned PDFs requiring OCR are not supported in the current version.
+- Similarity scoring is based on embeddings and does not explicitly evaluate years of experience.
 
 ---
 
-## Author
+Future Improvements
+
+- OCR support for scanned resumes
+- Advanced skill extraction using NLP and Named Entity Recognition (NER)
+- Experience-based scoring
+- Multi-JD comparison
+- Interactive web dashboard
+- Resume summarization and interview question generation
+
+---
+
+Author
 
 Syed Zubair Yousuff
 
-Rooman Technologies - AI Agent Challenge Submission
+Rooman Technologies – AI Agent Challenge Submission
